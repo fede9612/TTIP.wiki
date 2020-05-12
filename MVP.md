@@ -21,6 +21,7 @@ Listado de requerimientos o casos de uso.
 
 ### Requerimientos funcionales
 * Navegación
+* Login
 * Alta de empresa
 * Alta de Local
 * Elasticsearch
