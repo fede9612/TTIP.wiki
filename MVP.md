@@ -4,12 +4,12 @@ Listado de requerimientos o casos de uso.
 * Filtrar local más cercano al buscar un producto `Hecho`
 * Buscar un local por su rubro
 * Alta de empresa
-* Alta de Local
-* Alta de producto
+* Alta de Local `Hecho`
+* Alta de producto `Hecho`
 * Modificaciones de empresa
 * Modificaciones de producto
 * Eliminación de empresa
-* Eliminación de producto
+* Eliminación de producto `Hecho`
 
 ## Primer MVP (07/04/2020 - 30/04/2020)
 
