@@ -21,8 +21,8 @@ Listado de requerimientos o casos de uso.
 
 ### Requerimientos funcionales
 * Navegación `Hecho`
-* Login 
-* Alta de empresa
+* Login `Hecho`
+* Alta de empresa `Hecho`
 * Alta de producto `Hecho`
 * Alta de Local `Hecho`
 * Carrito de pedidos de una empresa `Hecho`
