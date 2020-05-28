@@ -31,7 +31,7 @@ Listado de requerimientos o casos de uso.
 * Confimación de compra un usuario `Hecho`
 * Elasticsearch
 
-## Tercer MVP (05/05/2020 - 28/05/2020)
+## Tercer MVP (28/05/2020 - )
 
 ### Requerimientos funcionales
 * Chat en el pedido
