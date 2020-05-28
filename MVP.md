@@ -30,3 +30,11 @@ Listado de requerimientos o casos de uso.
 * Visualización de carrito de compras de usuario `Hecho`
 * Confimación de compra un usuario `Hecho`
 * Elasticsearch
+
+## Tercer MVP (05/05/2020 - 28/05/2020)
+
+### Requerimientos funcionales
+* Chat en el pedido 
+* Página para la empresa(tipo tiendanube)
+* Mercadopago para el pago de plan(tipo suscripción mensual)
+
