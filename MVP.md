@@ -25,6 +25,8 @@ Listado de requerimientos o casos de uso.
 * Alta de empresa `Hecho`
 * Alta de producto `Hecho`
 * Alta de Local `Hecho`
-* Carrito de pedidos de una empresa `Hecho`
-* Carrito de compras de usuarios `Hecho`
+* Visualización de pedidos de empresa `Hecho`
+* Cambio de estado de pedidos de empresa `Hecho`
+* Visualización de carrito de compras de usuario `Hecho`
+* Confimación de compra un usuario `Hecho`
 * Elasticsearch
