@@ -37,4 +37,4 @@ Listado de requerimientos o casos de uso.
 * Chat en el pedido 
 * Página para la empresa(tipo tiendanube)
 * Mercadopago para el pago de plan(tipo suscripción mensual)
-
+* Compartir página de la empresa a través de Whatsapp, instagram, facebook.
