@@ -34,9 +34,9 @@ Listado de requerimientos o casos de uso.
 ## Tercer MVP (28/05/2020 - 30/06/2020)
 
 ### Requerimientos funcionales
-* Chat en el pedido
-* Notificar vía mail o wp a la empresa cuando tiene un pedido pendiente
-* Notificar vía mail o wp al usuario cuando un pedido está listo
+* Chat en el pedido `Hecho`
+* Notificar vía mail o wp a la empresa cuando tiene un pedido pendiente `Hecho`
+* Notificar vía mail o wp al usuario cuando un pedido está listo `Hecho`
 * Página para la empresa(tipo tiendanube)
 * Compartir página de la empresa a través de Whatsapp, instagram, facebook.
 * Mercadopago para el pago de plan(tipo suscripción mensual)
