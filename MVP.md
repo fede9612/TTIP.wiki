@@ -37,6 +37,7 @@ Listado de requerimientos o casos de uso.
 * Chat en el pedido `Hecho`
 * Notificar vía mail o wp a la empresa cuando tiene un pedido pendiente `Hecho`
 * Notificar vía mail o wp al usuario cuando un pedido está listo `Hecho`
+* Pagar por mercadopago los productos el carrito
 * Página para la empresa(tipo tiendanube)
 * Compartir página de la empresa a través de Whatsapp, instagram, facebook.
 * Mercadopago para el pago de plan(tipo suscripción mensual)
