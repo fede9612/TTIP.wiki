@@ -39,5 +39,6 @@ Listado de requerimientos o casos de uso.
 * Notificar vía mail o wp al usuario cuando un pedido está listo `Hecho`
 * Pagar por mercadopago los productos el carrito `Hecho`
 * Página para la empresa(tipo tiendanube)
-* Compartir página de la empresa a través de Whatsapp, instagram, facebook.
+* Compartir página de la empresa a través de Whatsapp, Facebook, Twitter, Telegram `Hecho`
+* Compartir producto a través de Whatsapp, Facebook, Twitter, Telegram `Hecho`
 * Mercadopago para el pago de plan(tipo suscripción mensual)
