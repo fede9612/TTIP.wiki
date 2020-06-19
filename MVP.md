@@ -35,8 +35,8 @@ Listado de requerimientos o casos de uso.
 
 ### Requerimientos funcionales
 * Chat en el pedido `Hecho`
-* Notificar vía mail o wp a la empresa cuando tiene un pedido pendiente `Hecho`
-* Notificar vía mail o wp al usuario cuando un pedido está listo `Hecho`
+* Notificar vía mail a la empresa cuando tiene un pedido pendiente `Hecho`
+* Notificar vía mail al usuario cuando un pedido está listo `Hecho`
 * Pagar por mercadopago los productos el carrito `Hecho`
 * Página para la empresa(tipo tiendanube)
 * Compartir página de la empresa a través de Whatsapp, Facebook, Twitter, Telegram `Hecho`
