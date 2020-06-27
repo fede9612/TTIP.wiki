@@ -41,4 +41,5 @@ Listado de requerimientos o casos de uso.
 * Página para la empresa(tipo tiendanube) `Hecho`
 * Compartir página de la empresa a través de Whatsapp, Facebook, Twitter, Telegram `Hecho`
 * Compartir producto a través de Whatsapp, Facebook, Twitter, Telegram `Hecho`
-* Mercadopago para el pago de plan(tipo suscripción mensual)
+* Mercadopago para el pago de plan(tipo suscripción mensual) `Hecho`
+* Compra de productos en la página de la empresa a través de Mercadopago `Hecho`
