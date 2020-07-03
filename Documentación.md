@@ -6,7 +6,7 @@
 
 **Requisitos:** 
 * Contar con una cuenta de Heroku
-* Heroku-cl instalado en el Sistema Operativo
+* Heroku-cli instalado en el Sistema Operativo
 
 **Conceptos básicos:**
 Esta aplicación cuenta con un backend y frontend por separado, al ser de este modo tendremos que realizar ciertos ajustes antes de deployar.
@@ -26,6 +26,14 @@ En el archivo server.js en el que trabajamos en el paso anterior debemos definir
 En este proyecto se está usando como motor de base de datos MongoDB, dicha conexión la establezco en el archivo server.js en el backend y la URL de conexión se recibe por una variable de entorno `process.env.CONNECTIONMONGODB`. Definir una variable de entorno en este caso es útil para luego definirla en la configuración de Heroku y la conexión con nuestra base de datos sea exitosa.
 
 #### 5)
+Existe 3 formas de deployar la aplicación en Heroku. a través de Heroku-cli, Github o Docker.
+En este caso lo haremos con el metodo Heroku-cli. Para este método necesitamos tener instalados en el sistema operativo Heroku-cli, una vez instalados nos dirigimos a nuestra aplicación de backend y por consola ejecutamos el siguiente código `heroku login` para logueamos con nuestro usuario. 
+
+Una vez logueados necesitamos crear una un repositorio Git y una "aplicación" en Heroku para almacenar nuestra aplicación, ejecutamos `heroku create nombre-aplicación`. En este paso nos puede dar un error si el nombre de la aplicación ya existe en Heroku.
+
+Por último agregamos el repositorio de git que Heroku haya creado en el paso anterior de la siguiente manera `heroku git:remote -a nombre-aplicación`. Por último nos queda hacer `git add .` y `git commit -m "Deploy aplication"` para subir todo a nuestro repositorio de Heroku y al pushearlo a la rama master automáticamente se hará el deploy, ejecutamos `git push heroku master`. Al ejecutar este último comando nos dará la URL en la cual se almacena nuestra aplicación para acceder a ella.
+
+
 
 
 
