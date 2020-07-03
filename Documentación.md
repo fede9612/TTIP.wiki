@@ -33,7 +33,8 @@ Una vez logueados necesitamos crear una un repositorio Git y una "aplicación" e
 
 Por último agregamos el repositorio de git que Heroku haya creado en el paso anterior de la siguiente manera `heroku git:remote -a nombre-aplicación`. Por último nos queda hacer `git add .` y `git commit -m "Deploy aplication"` para subir todo a nuestro repositorio de Heroku y al pushearlo a la rama master automáticamente se hará el deploy, ejecutamos `git push heroku master`. Al ejecutar este último comando nos dará la URL en la cual se almacena nuestra aplicación para acceder a ella.
 
-
+#### 6) 
+Por último nos queda definir las variables de entorno
 
 
 
