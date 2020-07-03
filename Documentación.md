@@ -10,7 +10,7 @@
 
 **Conceptos básicos:**
 Esta aplicación cuenta con un backend y frontend por separado, al ser de este modo tendremos que realizar ciertos ajustes antes de deployar.
-Lo que haremos a continuación es importar el build del frontend al backend para que podamos "subir" a Heroku nuestro backend y ya contendrá el frontend.
+Lo que haremos a continuación es importar el build del frontend al backend para que podamos "subir" a Heroku nuestro backend que ya contendrá el frontend.
 
 #### 1) 
 En la carpeta de nuestro frontend correr el comando `npm run build`. Este comando nos generará una carpeta llamada build, dentro de esta carpeta se encontrará nuestra aplicación frontend compilada y optimizada para poner en producción.
