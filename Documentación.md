@@ -34,7 +34,7 @@ Una vez logueados necesitamos crear una un repositorio Git y una "aplicación" e
 Por último agregamos el repositorio de git que Heroku haya creado en el paso anterior de la siguiente manera `heroku git:remote -a nombre-aplicación`. Por último nos queda hacer `git add .` y `git commit -m "Deploy aplication"` para subir todo a nuestro repositorio de Heroku y al pushearlo a la rama master automáticamente se hará el deploy, ejecutamos `git push heroku master`. Al ejecutar este último comando nos dará la URL en la cual se almacena nuestra aplicación para acceder a ella.
 
 #### 6) 
-Por último nos queda definir las variables de entorno
+Por último nos queda definir las variables de entorno. Nos dirigimos a la página de Heroku, entramos a la aplicación que tiene el nombre que definimos anteriormente por consola y nos vamos a la parte de configuraciones, aquí encontraremos un apartado que se llama Config Vars en donde podremos escribir las variables por Clave, Valor. Por ejemplo si nuestra variable de entorno era `process.env.CONNECTIONMONGODB`, nuestra clave será **CONNECTIONMONGODB** y el valor el String de conexión a nuestra base de datos.
 
 
 
