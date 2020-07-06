@@ -9,11 +9,32 @@
 * Heroku-cli instalado en el Sistema Operativo
 
 **Conceptos básicos:**
-Esta aplicación cuenta con un backend y frontend por separado, al ser de este modo tendremos que realizar ciertos ajustes antes de deployar.
-Lo que haremos a continuación es importar el build del frontend al backend para que podamos "subir" a Heroku nuestro backend que ya contendrá el frontend.
+Esta aplicación cuenta con un backend y frontend por separado, al ser de este modo tendremos que realizar una aplicación Heroku tanto para el backend como para el frontend para poder desplegar nuestra aplicación en distintas URL para luego ser indexado el backend por nuestro frontend y el frontend por el navegador web.
 
 #### 1) 
-En la carpeta de nuestro frontend correr el comando `npm run build`. Este comando nos generará una carpeta llamada build, dentro de esta carpeta se encontrará nuestra aplicación frontend compilada y optimizada para poner en producción.
+En la carpeta de nuestro frontend debemos correr el comando `npm run build`. Este comando nos generará una carpeta llamada build, dentro de esta se encontrará nuestra aplicación frontend compilada y optimizada para poner en producción. El comando `npm run build` se configura en el archivo package.json, en mi caso al ejecutar el build va a leer variables de entorno del archivo .env.production como se ve a continuación "build": "env-cmd -f .env.production react-scripts build". El framework env-cmd nos ayuda a leer las variables de entorno de nuestro frontend.
+
+#### 2)
+Debemos agregar en nuestra carpeta de fontend un archivo server.js al igual como tenemos en backend para mostrar nuestras páginas al recibir solicitudes de las URL. Dicho archivo debe tener Express instalado al igual que en backend. El archivo se verá así:
+```javascript
+const express = require('express');
+var cors = require('cors');
+const app = express();
+const path = require('path');
+const port = process.env.PORT || 3001
+
+app.use(cors());
+app.use('/', express.static(path.join(__dirname, 'build')));
+
+app.listen(port, () => console.log("Listening on Port", port));`
+```
+#### 3)
+Existe 3 formas de deployar la aplicación en Heroku. a través de Heroku-cli, Github o Docker.
+En este caso lo haremos con el metodo Heroku-cli. Para este método necesitamos tener instalados en el sistema operativo Heroku-cli, una vez instalados nos dirigimos a nuestra aplicación de frontend y por consola ejecutamos el siguiente código `heroku login` para logueamos con nuestro usuario.
+
+Una vez logueados necesitamos crear una un repositorio local de Git y una "aplicación" en Heroku para almacenar nuestra aplicación, ejecutamos `heroku create nombre-aplicación`. En este paso nos puede dar un error si el nombre de la aplicación ya existe en Heroku.
+
+Por último agregamos el repositorio de git que Heroku haya creado en el paso anterior de la siguiente manera `heroku git:remote -a nombre-aplicación`. Por último nos queda hacer `git add .` y `git commit -m "Deploy aplication"` para subir todo a nuestro repositorio de Heroku y al pushearlo a la rama master automáticamente se hará el deploy, ejecutamos `git push heroku master`. Al ejecutar este último comando nos dará la URL en la cual se almacena nuestra aplicación para acceder a ella y ya podremos ver nuestro frontend funcionando.
 
 #### 2) 
 En nuestra carpeta de backend tendremos que crear una nueva carpeta llamada 'public' (No necesariamente se tiene que nombrar así). Adentro de la carpeta `public` pegaremos todos los archivos que tengamos en nuestra carpeta `build` del paso anterior. El motivo de hacer esto es para tener nuestra aplicación de frontend en una misma ubicación para deployar en Heroku sin inconvenientes.
@@ -29,7 +50,7 @@ En este proyecto se está usando como motor de base de datos MongoDB, dicha cone
 Existe 3 formas de deployar la aplicación en Heroku. a través de Heroku-cli, Github o Docker.
 En este caso lo haremos con el metodo Heroku-cli. Para este método necesitamos tener instalados en el sistema operativo Heroku-cli, una vez instalados nos dirigimos a nuestra aplicación de backend y por consola ejecutamos el siguiente código `heroku login` para logueamos con nuestro usuario. 
 
-Una vez logueados necesitamos crear una un repositorio Git y una "aplicación" en Heroku para almacenar nuestra aplicación, ejecutamos `heroku create nombre-aplicación`. En este paso nos puede dar un error si el nombre de la aplicación ya existe en Heroku.
+Una vez logueados necesitamos crear una un repositorio local de Git y una "aplicación" en Heroku para almacenar nuestra aplicación, ejecutamos `heroku create nombre-aplicación`. En este paso nos puede dar un error si el nombre de la aplicación ya existe en Heroku.
 
 Por último agregamos el repositorio de git que Heroku haya creado en el paso anterior de la siguiente manera `heroku git:remote -a nombre-aplicación`. Por último nos queda hacer `git add .` y `git commit -m "Deploy aplication"` para subir todo a nuestro repositorio de Heroku y al pushearlo a la rama master automáticamente se hará el deploy, ejecutamos `git push heroku master`. Al ejecutar este último comando nos dará la URL en la cual se almacena nuestra aplicación para acceder a ella.
 
