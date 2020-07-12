@@ -7,7 +7,7 @@
 Esta aplicación cuenta con un Marketplace de Mercadopago. Un markateplace es una tienda en donde nosotros tenemos vendedores, estos vendedores son los usuarios de nuestra página, ellos configuran su cuenta de mercadopago en nuestra página otorgándonos ciertos permisos y convirtiéndose en nuestros vendedores, de este modo cuando se reciba un pago para el usuario "x" primero el pago pasara por nuestro marketplace por si queremos cobrar alguna comisión para luego depositar el dinero al usuario "x".
 
 
-**Poner en productivo**
+**Poner en productivo:**
 Para poner en productivo Mercadopago tendremos que brindar algunos datos que nos solicita para habilitar nuestras credenciales en producción, para más información entre [Aquí](https://www.mercadopago.com.ar/developers/es/guides/faqs/credentials/).
 
 
