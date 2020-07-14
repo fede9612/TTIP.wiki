@@ -1,6 +1,10 @@
 ## que ofrezco(Que servicio brinda mi aplicación)
 ## como lo hice(que tecnología y frameworks utilice y demás por ejemplo S3, Google Maps, Travis, MongooDB nube, etc) 
 
+### Alias de empresa
+
+El alias de empresa es el dominio que tiene una empresa. Cuando en el navegador se busque link.com/empresa/pepita, el alias de una empresa en este caso es pepita. Este alias es única entre todas las empresas, se escribe en minúsculas y sin espacios(esto se chequea desde frontend donde se carga dicha alias).
+
 ### Integración con Mercadopago.
 
 **Conceptos básicos:**
